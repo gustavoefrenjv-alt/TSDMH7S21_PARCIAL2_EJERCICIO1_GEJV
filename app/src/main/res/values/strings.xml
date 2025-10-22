@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TSDMH7S21_PARCIAL2_EJERCICIO1_GEJV</string>
+    <string name="p1t1">componentes_andorid</string>
+    <string name="imgdescript">img</string>
+    <string name="p2t1">cuestionario de opcion multiple</string>
+    <string name="preg1">sexo?</string>
+    <string name="p1r1">hombre</string>
+    <string name="p1r2">mujer</string>
+    <string name="p1r3">otro</string>
+    <string name="p2btn1">cargar scroll</string>
+
+</resources>
